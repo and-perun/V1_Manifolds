@@ -1,0 +1,9 @@
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.1.3
+matplotlib==3.6.2
+jupyter==1.0.0
+notebook
+ipykernel==6.14
+KDEpy
+git+https://github.com/dyballa/IAN.git@v1.1.2
